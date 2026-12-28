@@ -60,7 +60,6 @@ Proceedings of SCA2012 (ACM SIGGRAPH/Eurographics Symposium on Computer Animatio
 ```
 iPad-SimEnergy/
 ├── README.md                          # This file
-├── AGENTS.md                          # Swift migration guide
 ├── iPad-SimEnergy/
 │   ├── AppDelegate.swift              # Swift application delegate
 │   ├── ViewController.swift           # Modern Swift view controller
